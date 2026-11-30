@@ -78,7 +78,7 @@ jobs:
 
       - name: Build 8811au.ko
         working-directory: driver
-        run: |
+        run: |TEST
           sed -i 's/CONFIG_PLATFORM_I386_PC = y/CONFIG_PLATFORM_I386_PC = n/' Makefile
           sed -i 's/CONFIG_PLATFORM_ANDROID_ARM64 = n/CONFIG_PLATFORM_ANDROID_ARM64 = y/' Makefile
           KDIR=$(pwd)/../kernel
